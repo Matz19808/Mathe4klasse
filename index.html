@@ -3,13 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Mathe-Genie Klasse 4</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🧙</text></svg>">
 <meta name="claude:search" content="Mathe-Übungs-App für die 4. Klasse der Grundschule: Sachaufgaben und die Grundrechenarten Plus, Minus, Mal und Geteilt in drei Schwierigkeitsstufen. Runden mit zehn Aufgaben, Rechenweg und Sterne. Auch Rechentrainer oder Mathe-Quiz genannt.">
-<meta name="theme-color" content="#3b6fe0">
-<link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#eef4ff;--card:#fff;--tx:#1d2433;--mu:#5d6b85;--bd:#d5dff2;--ac:#3b6fe0;--acx:#fff;--ok:#1f9d55;--okb:#dff5e8;--no:#d6453d;--nob:#fde5e3;--st:#f2b01e;
@@ -48,7 +43,7 @@ input{font:inherit;font-size:1.4rem;width:100%;max-width:240px;padding:10px 12px
 <body>
 <main>
 <section id="home">
-  <h1>Mathe-Genie Klasse 4</h1>
+  <h1>🧙 Mathe-Genie Klasse 4</h1>
   <p class="sub">Zehn Aufgaben pro Runde. Viel Erfolg!</p>
   <h2>Was möchtest du üben?</h2>
   <div class="chips" id="cm">
@@ -182,7 +177,6 @@ $("menu").onclick=()=>{showBest();show("home")};
 $("ck").onclick=check;
 $("in").addEventListener("keydown",e=>{if(e.key==="Enter")check()});
 showBest();
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
 </html>
